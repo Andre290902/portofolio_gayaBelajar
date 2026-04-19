@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Cek Data Siswa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 min-h-screen">
+  <header class="bg-gradient-to-r from-blue-800 to-green-700 text-white p-6 shadow-lg">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-4 items-center">
+      <div>
+        <h1 class="text-3xl font-bold">Cek Data Siswa</h1>
+        <p class="text-slate-200">Versi statis halaman khusus guru.</p>
+      </div>
+      <a href="guru.html" class="bg-white text-blue-900 px-5 py-3 rounded-2xl font-semibold hover:bg-slate-100 transition">Kembali</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <div class="grid gap-6 lg:grid-cols-2">
+      <section class="bg-white rounded-3xl shadow-xl p-8">
+        <h2 class="text-2xl font-bold mb-4">Ringkasan Siswa</h2>
+        <p class="text-slate-600 mb-6">Tabel ringkasan data siswa dan gaya belajar.</p>
+        <div class="overflow-x-auto rounded-3xl border border-slate-200">
+          <table class="min-w-full text-left border-collapse">
+            <thead class="bg-slate-100">
+              <tr>
+                <th class="px-5 py-4 font-semibold">Nama</th>
+                <th class="px-5 py-4 font-semibold">Kelas</th>
+                <th class="px-5 py-4 font-semibold">Gaya Belajar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-t border-slate-200">
+                <td class="px-5 py-4">Ria Putri</td>
+                <td class="px-5 py-4">8C</td>
+                <td class="px-5 py-4">Visual</td>
+              </tr>
+              <tr class="border-t border-slate-200">
+                <td class="px-5 py-4">Dedi Saputra</td>
+                <td class="px-5 py-4">8A</td>
+                <td class="px-5 py-4">Kinestetik</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="bg-white rounded-3xl shadow-xl p-8">
+        <h2 class="text-2xl font-bold mb-4">Ekspor Data</h2>
+        <p class="text-slate-600 mb-6">Contoh tombol ekspor yang pada versi dinamis menghasilkan file Excel.</p>
+        <button type="button" class="bg-green-600 text-white px-6 py-3 rounded-2xl hover:bg-green-700 transition">Unduh Data (Demo)</button>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

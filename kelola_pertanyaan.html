@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kelola Pertanyaan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen">
+  <header class="bg-blue-900 text-white p-6 shadow-lg">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-4 items-center">
+      <div>
+        <h1 class="text-3xl font-bold">Kelola Pertanyaan</h1>
+        <p class="text-slate-200">Contoh tampilan halaman manajemen pertanyaan.</p>
+      </div>
+      <a href="guru.html" class="bg-white text-blue-900 px-5 py-3 rounded-2xl font-semibold hover:bg-slate-100 transition">Kembali ke Dashboard</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <section class="bg-white rounded-3xl shadow-xl p-8">
+      <div class="flex flex-col md:flex-row justify-between gap-4 mb-6">
+        <div>
+          <h2 class="text-2xl font-bold">Daftar Pertanyaan</h2>
+          <p class="text-slate-600">Preview pertanyaan untuk kuesioner gaya belajar.</p>
+        </div>
+        <button type="button" class="self-start bg-blue-700 text-white px-6 py-3 rounded-2xl hover:bg-blue-800 transition">Tambah Pertanyaan (Demo)</button>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="min-w-full border-collapse text-left">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="px-5 py-4 font-semibold">No</th>
+              <th class="px-5 py-4 font-semibold">Kode</th>
+              <th class="px-5 py-4 font-semibold">Pertanyaan</th>
+              <th class="px-5 py-4 font-semibold">Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200">
+              <td class="px-5 py-4">1</td>
+              <td class="px-5 py-4">V01</td>
+              <td class="px-5 py-4">Saya mudah memahami materi lewat gambar.</td>
+              <td class="px-5 py-4">Edit | Hapus</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="px-5 py-4">2</td>
+              <td class="px-5 py-4">A01</td>
+              <td class="px-5 py-4">Saya lebih cepat memahami lewat penjelasan lisan.</td>
+              <td class="px-5 py-4">Edit | Hapus</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

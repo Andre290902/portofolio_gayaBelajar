@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kelola Akun - Gaya Belajar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen">
+  <header class="bg-blue-900 text-white p-6 shadow-lg">
+    <div class="max-w-6xl mx-auto flex flex-col lg:flex-row justify-between items-center gap-4">
+      <div>
+        <h1 class="text-3xl font-bold">Kelola Akun</h1>
+        <p class="text-slate-200">Halaman statis admin untuk portofolio.</p>
+      </div>
+      <a href="index.html" class="bg-white text-blue-900 px-5 py-3 rounded-2xl font-semibold shadow-sm hover:bg-slate-100 transition">Kembali ke Beranda</a>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto p-6 space-y-8">
+    <section class="bg-white rounded-3xl shadow-lg p-8">
+      <h2 class="text-2xl font-bold mb-4">Tambah Akun Baru</h2>
+      <form class="grid gap-6 md:grid-cols-2">
+        <div>
+          <label class="block text-sm font-semibold mb-2">Username</label>
+          <input type="text" placeholder="username" class="w-full border border-slate-300 rounded-xl p-4 focus:ring-2 focus:ring-blue-400 outline-none">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold mb-2">Password</label>
+          <input type="password" placeholder="password" class="w-full border border-slate-300 rounded-xl p-4 focus:ring-2 focus:ring-blue-400 outline-none">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold mb-2">Konfirmasi Password</label>
+          <input type="password" placeholder="konfirmasi password" class="w-full border border-slate-300 rounded-xl p-4 focus:ring-2 focus:ring-blue-400 outline-none">
+        </div>
+        <div>
+          <label class="block text-sm font-semibold mb-2">Role</label>
+          <select class="w-full border border-slate-300 rounded-xl p-4 focus:ring-2 focus:ring-blue-400 outline-none">
+            <option>Admin</option>
+            <option>Guru</option>
+            <option>Siswa</option>
+          </select>
+        </div>
+      </form>
+      <button type="button" class="mt-6 bg-blue-700 text-white px-7 py-3 rounded-2xl hover:bg-blue-800 transition">Simpan (Demo)</button>
+    </section>
+
+    <section class="bg-white rounded-3xl shadow-lg p-8">
+      <h2 class="text-2xl font-bold mb-4">Daftar Akun</h2>
+      <div class="overflow-x-auto">
+        <table class="min-w-full text-left border-collapse">
+          <thead class="bg-slate-100">
+            <tr>
+              <th class="px-5 py-4 font-semibold">#</th>
+              <th class="px-5 py-4 font-semibold">Username</th>
+              <th class="px-5 py-4 font-semibold">Role</th>
+              <th class="px-5 py-4 font-semibold">Nama</th>
+              <th class="px-5 py-4 font-semibold">Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-slate-200">
+              <td class="px-5 py-4">1</td>
+              <td class="px-5 py-4">admin</td>
+              <td class="px-5 py-4">Admin</td>
+              <td class="px-5 py-4">-</td>
+              <td class="px-5 py-4">Tombol Edit / Hapus</td>
+            </tr>
+            <tr class="border-t border-slate-200">
+              <td class="px-5 py-4">2</td>
+              <td class="px-5 py-4">guru1</td>
+              <td class="px-5 py-4">Guru</td>
+              <td class="px-5 py-4">-</td>
+              <td class="px-5 py-4">Tombol Edit / Hapus</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
